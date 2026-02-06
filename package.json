@@ -1,0 +1,35 @@
+{
+  "name": "blitztools-ai-tools",
+  "version": "1.0.0",
+  "description": "AI-powered browser tools — remove backgrounds, remove objects, face swap. ONNX models running in WebAssembly. Zero uploads.",
+  "homepage": "https://blitztools.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsvvsolsllc/blitztools-ai-tools"
+  },
+  "keywords": [
+    "ai-tools",
+    "remove-background",
+    "remove-object",
+    "face-swap",
+    "browser-ai",
+    "onnx",
+    "webassembly",
+    "onnx-runtime-web",
+    "background-removal",
+    "image-segmentation",
+    "inpainting",
+    "face-detection",
+    "client-side-ai",
+    "privacy-ai",
+    "webgpu",
+    "machine-learning",
+    "browser-ml",
+    "free-ai-tools"
+  ],
+  "author": "JSVV SOLS LLC",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/jsvvsolsllc/blitztools-ai-tools/issues"
+  }
+}
