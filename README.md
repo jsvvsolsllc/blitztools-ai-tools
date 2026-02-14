@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="https://blitztools.app/logo.svg" alt="BlitzTools AI Tools" width="80" />
+  <img src="https://mioffice.ai/logo.svg" alt="MiOffice AI Tools" width="80" />
 </p>
 
-<h1 align="center">BlitzTools AI Tools</h1>
+<h1 align="center">MiOffice AI Tools</h1>
 
 <p align="center">
   <strong>AI-powered image processing that runs entirely in your browser. ONNX models + WebAssembly. Zero uploads.</strong>
 </p>
 
 <p align="center">
-  <a href="https://blitztools.app/tools/ai"><img src="https://img.shields.io/badge/Try%20Now-blitztools.app-2563EB?style=for-the-badge" alt="Try BlitzTools AI Tools" /></a>
+  <a href="https://mioffice.ai/tools/ai"><img src="https://img.shields.io/badge/Try%20Now-mioffice.ai-2563EB?style=for-the-badge" alt="Try MiOffice AI Tools" /></a>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 ## About
 
-**[BlitzTools AI Tools](https://blitztools.app/tools/ai)** runs production-quality AI models directly in your browser. No cloud APIs. No file uploads. No subscriptions. Models are loaded once and execute locally using ONNX Runtime Web with WebAssembly and WebGPU backends.
+**[MiOffice AI Tools](https://mioffice.ai/tools/ai)** runs production-quality AI models directly in your browser. No cloud APIs. No file uploads. No subscriptions. Models are loaded once and execute locally using ONNX Runtime Web with WebAssembly and WebGPU backends.
 
 This is real AI inference running on your device -- not a wrapper around a cloud API.
 
@@ -35,9 +35,9 @@ This is real AI inference running on your device -- not a wrapper around a cloud
 
 | Tool | Model | Description | Link |
 |------|-------|-------------|------|
-| **Remove Background** | U2-Net / RMBG-1.4 | Remove image backgrounds with AI segmentation. One-click, instant results. | [Open](https://blitztools.app/tools/ai/remove-background) |
-| **Remove Object** | LaMa Inpainting | Select and remove unwanted objects from photos. AI fills in the background naturally. | [Open](https://blitztools.app/tools/ai/remove-object) |
-| **Face Swap** | InsightFace | Swap faces between images using AI face detection and synthesis. | [Open](https://blitztools.app/tools/ai/face-swap) |
+| **Remove Background** | U2-Net / RMBG-1.4 | Remove image backgrounds with AI segmentation. One-click, instant results. | [Open](https://mioffice.ai/tools/ai/remove-background) |
+| **Remove Object** | LaMa Inpainting | Select and remove unwanted objects from photos. AI fills in the background naturally. | [Open](https://mioffice.ai/tools/ai/remove-object) |
+| **Face Swap** | InsightFace | Swap faces between images using AI face detection and synthesis. | [Open](https://mioffice.ai/tools/ai/face-swap) |
 
 ---
 
@@ -77,11 +77,11 @@ Browser
 
 ### Privacy
 
-Your images **never leave your device**. Cloud AI services require you to upload your photos to their servers. [BlitzTools AI Tools](https://blitztools.app/tools/ai) process everything locally. This matters for personal photos, confidential documents, and sensitive content.
+Your images **never leave your device**. Cloud AI services require you to upload your photos to their servers. [MiOffice AI Tools](https://mioffice.ai/tools/ai) process everything locally. This matters for personal photos, confidential documents, and sensitive content.
 
 ### No API Costs
 
-Cloud AI APIs charge per request. [BlitzTools AI Remove Background](https://blitztools.app/tools/ai/remove-background) is free and unlimited. Process thousands of images without paying a cent.
+Cloud AI APIs charge per request. [MiOffice AI Remove Background](https://mioffice.ai/tools/ai/remove-background) is free and unlimited. Process thousands of images without paying a cent.
 
 ### No Rate Limits
 
@@ -89,7 +89,7 @@ No daily caps, no throttling, no queues. Process as many images as you want, as 
 
 ### Offline Capable
 
-After the initial model download, [BlitzTools AI Tools](https://blitztools.app/tools/ai) work completely offline. Models are cached in the browser's storage.
+After the initial model download, [MiOffice AI Tools](https://mioffice.ai/tools/ai) work completely offline. Models are cached in the browser's storage.
 
 ---
 
@@ -107,9 +107,9 @@ After the initial model download, [BlitzTools AI Tools](https://blitztools.app/t
 
 ## Use Cases
 
-- **E-commerce product photos** — Remove backgrounds from product images with [BlitzTools Remove Background](https://blitztools.app/tools/ai/remove-background). Process entire catalogs locally.
-- **Photo cleanup** — Remove photobombers, power lines, or unwanted objects with [BlitzTools Remove Object](https://blitztools.app/tools/ai/remove-object).
-- **Creative projects** — Swap faces for memes, art, and creative content with [BlitzTools Face Swap](https://blitztools.app/tools/ai/face-swap).
+- **E-commerce product photos** — Remove backgrounds from product images with [MiOffice Remove Background](https://mioffice.ai/tools/ai/remove-background). Process entire catalogs locally.
+- **Photo cleanup** — Remove photobombers, power lines, or unwanted objects with [MiOffice Remove Object](https://mioffice.ai/tools/ai/remove-object).
+- **Creative projects** — Swap faces for memes, art, and creative content with [MiOffice Face Swap](https://mioffice.ai/tools/ai/face-swap).
 - **Batch processing** — Process hundreds of images without API costs or rate limits.
 - **Sensitive content** — Process private or confidential images without uploading to third-party servers.
 
@@ -130,7 +130,7 @@ After the initial model download, [BlitzTools AI Tools](https://blitztools.app/t
 
 ## Comparison with Cloud Services
 
-| Feature | BlitzTools AI | Cloud AI Services |
+| Feature | MiOffice AI | Cloud AI Services |
 |---------|--------------|-------------------|
 | Privacy | Files never leave device | Files uploaded to servers |
 | Cost | Free, unlimited | Pay per API call |
@@ -143,10 +143,10 @@ After the initial model download, [BlitzTools AI Tools](https://blitztools.app/t
 
 ## Also Check Out
 
-- [BlitzTools Image Tools](https://blitztools.app/tools/image) — Compress, resize, crop, and convert images in browser.
-- [BlitzTools PDF Tools](https://blitztools.app/tools/pdf) — Merge, split, compress, edit PDFs in browser.
-- [BlitzTools Video Tools](https://blitztools.app/tools/video) — Compress and convert videos with FFmpeg WASM.
-- [All BlitzTools](https://blitztools.app) — 66+ free browser-based tools.
+- [MiOffice Image Tools](https://mioffice.ai/tools/image) — Compress, resize, crop, and convert images in browser.
+- [MiOffice PDF Tools](https://mioffice.ai/tools/pdf) — Merge, split, compress, edit PDFs in browser.
+- [MiOffice Video Tools](https://mioffice.ai/tools/video) — Compress and convert videos with FFmpeg WASM.
+- [All MiOffice](https://mioffice.ai) — 66+ free browser-based tools.
 
 ---
 
